@@ -1,0 +1,231 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #DDEBDD;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: white;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-mark {
+    width: 55px;
+    height: 55px;
+    background-color: #6c3483;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.brand-text h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #222;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: #555;
+    padding: 10px 15px;
+    border-radius: 30px;
+    background-color: #f1f2f6;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    color: white;
+    background-color: #6c5ce7;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.3);
+}
+
+/* About section */
+.about {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 45px 8%;
+    min-height: 500px;
+}
+
+.intro {
+    flex: 1;
+}
+
+.r-pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #fffdf8;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.intro h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.intro h3 {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.intro p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #555;
+}
+
+/* Other sections */
+.extra {
+    padding: 50px 8%;
+    margin: 25px auto;
+    max-width: 1000px;
+    background-color: #f8f4fb;
+    border-radius: 12px;
+    line-height: 1.8;
+    scroll-margin-top: 20px;
+}
+
+.extra h2 {
+    color: #6c3483;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.extra p {
+    color: #444;
+    font-size: 16px;
+}
+
+.extra img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Skills */
+.extra ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.extra li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+
+.skill-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.design-icon {
+    background: #fff0e8;
+    color: #e44d26;
+}
+
+.programming-icon {
+    background: #e8f2ff;
+    color: #2563eb;
+}
+
+.networking-icon {
+    background: #e6f7ed;
+    color: #16803d;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 30px 7%;
+    }
+
+    .intro h1 {
+        font-size: 32px;
+    }
+
+    .r-pic {
+        width: 230px;
+        height: 230px;
+    }
+
+    .extra {
+        margin: 15px;
+        padding: 30px 6%;
+    }
+}

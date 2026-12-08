@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean Kiiza - Personal Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <div class="top-bar">JK</div>
+
+            <div class="header-titles">
+                <h1>Welcome to My Personal Blog</h1>
+                <p>Sharing experiences, learning journey, interests, and ideas</p>
+            </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggleBtn">
+            Change Theme
+        </button>
+<nav>
+    <a href="../../index.html" class="group-blog-btn">
+        ← Back to Our Group Blog
+    </a>
+</nav>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <section class="intro-section">
+
+            <img src="images/jean.jpeg"
+                 alt="Jean's personal photo"
+                 class="profile-photo">
+
+            <div class="intro-text">
+                <h2>About Me</h2>
+
+                <p>
+                    Hello welcome to my personal blog! This is a space
+                    where I share my experiences, learning journey,
+                    interests, and ideas. I have a belief that every day
+                    offers an opportunity to learn something new,
+                    develop useful skills, and become a better version
+                    of ourselves.
+                </p>
+
+                <p>
+                    I am a university student with a strong interest
+                    in technology, personal development, and solving
+                    real world problems. I enjoy learning new things,
+                    exploring creative ideas, and discovering how
+                    technology can make life easier.
+                </p>
+            </div>
+
+        </section>
+
+        <h2 class="section-heading">Explore My Blog Sessions</h2>
+
+        <div class="sessions-grid">
+
+            <!-- Session 1 -->
+            <div class="session-card">
+                <div>
+                    <img src="images/muk.jpeg" alt="My Learning Journey">
+
+                    <h3>Session 1: Makerere Academic Journey</h3>
+
+                    <p>
+                        My journey in Information Systems and Technology
+                        at Makerere University, focusing on programming,
+                        databases, and turning data into useful insights.
+                    </p>
+                </div>
+
+                <button class="btn-details" onclick="openModal('modal1')">
+                    View Session Info
+                </button>
+            </div>
+
+            <!-- Session 2 -->
+            <div class="session-card">
+                <div>
+                    <img src="images/techno.jpeg" alt="Solving technological problems">
+
+                    <h3>Session 2: Goals & Ambitions</h3>
+
+                    <p>
+                        Developing technical skills, analytical
+                        capabilities, leadership, and teamwork to
+                        create solutions that benefit individuals
+                        and communities.
+                    </p>
+                </div>
+
+                <button class="btn-details" onclick="openModal('modal2')">
+                    View Session Info
+                </button>
+            </div>
+
+            <!-- Session 3 -->
+            <div class="session-card">
+                <div>
+                    <img src="images/stair.jpeg" alt="Personal beliefs and interests">
+
+                    <h3>Session 3: Interests, Hobbies & Motto</h3>
+
+                    <p>
+                        "Small steps every day lead to real achievements."
+                        Exploring technology, maintaining balance,
+                        and building a better future.
+                    </p>
+                </div>
+
+                <button class="btn-details" onclick="openModal('modal3')">
+                    View Session Info
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Message section -->
+        <section class="message-section">
+
+            <h2>Leave a Message Here</h2>
+
+            <p>
+                This is a textarea:
+            </p>
+
+            <textarea name="message" rows="5"
+                placeholder="Write your message here...">This semester I must pass highly as all possible.</textarea>
+
+        </section>
+
+    </main>
+
+    <!-- Modal 1 -->
+    <div class="modal" id="modal1">
+        <div class="modal-content">
+
+            <button class="close-btn" onclick="closeModal('modal1')"
+                    aria-label="Close">&times;</button>
+
+            <h2>Session 1: My Learning Journey at Makerere</h2>
+
+            <p>
+                My journey in Information Systems and Technology is
+                helping me understand how digital systems work and
+                how they can be used to solve everyday challenges.
+            </p>
+
+            <p>
+                I am particularly interested in programming, databases,
+                and data analysis. Learning these areas teaches me how
+                to organize information, build applications, and turn
+                data into useful insights.
+            </p>
+
+            <p>
+                Although learning technology can sometimes be
+                challenging, I see every challenge as an opportunity
+                to improve. My goal is to continue developing my
+                technical skills and use them to create solutions
+                that benefit individuals and communities.
+            </p>
+
+            <button class="btn-details" onclick="closeModal('modal1')">
+                Close Window
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal" id="modal2">
+        <div class="modal-content">
+
+            <button class="close-btn" onclick="closeModal('modal2')"
+                    aria-label="Close">&times;</button>
+
+            <h2>Session 2: My Goals and Ambitions</h2>
+
+            <p>
+                My goal is to become a knowledgeable, innovative,
+                and responsible professional who uses technology
+                to solve meaningful problems.
+            </p>
+
+            <p>
+                I want to strengthen my programming and analytical
+                skills, gain practical experience, and participate
+                in projects that create positive change.
+            </p>
+
+            <p>
+                Beyond my academic success, I hope to develop leadership,
+                communication, and teamwork skills. I believe that
+                success comes from consistency, curiosity, hard work,
+                and the willingness to learn from mistakes.
+            </p>
+
+            <button class="btn-details" onclick="closeModal('modal2')">
+                Close Window
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal" id="modal3">
+        <div class="modal-content">
+
+            <button class="close-btn" onclick="closeModal('modal3')"
+                    aria-label="Close">&times;</button>
+
+            <h2>Session 3: Interests, Hobbies & Personal Motto</h2>
+
+            <p>
+                <strong>Personal Motto:</strong>
+                "Small steps every day lead to real achievements."
+            </p>
+
+            <p>
+                I believe that progress does not always happen overnight.
+                Every new skill learned, every challenge overcome,
+                and every lesson gained contributes to a better future.
+            </p>
+
+            <p>
+                Outside my academic work, I value activities that help
+                me grow, stay curious, and understand the world around me.
+                Some of the interests I enjoy exploring include technology,
+                learning new skills, discovering innovative ideas,
+                and working with others.
+            </p>
+
+            <button class="btn-details" onclick="closeModal('modal3')">
+                Close Window
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        <p><strong>Contact Me:</strong></p>
+
+        <p>
+            Email:
+            <a href="mailto:jeankiiza80@gmail.com">
+                jeankiiza80@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Phone:
+            <a href="tel:+256793380459">
+                (079) 338-0459
+            </a>
+        </p>
+
+        <p>&copy; 2026 Jean Kiiza. All rights reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
